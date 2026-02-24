@@ -1,0 +1,13 @@
+[project]
+name = "bmrcl-ridership-revenue"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "kaleido>=1.2.0",
+    "pandas>=3.0.0",
+    "plotly>=6.5.2",
+    "pyarrow>=23.0.1",
+    "tabulate>=0.9.0",
+]
